@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --bg-dark: #08080a;
+  --bg-card-dark: #111115;
+  --blue-primary: #1d64dc;
+  --blue-bright: #2b73ff;
+  --text-dark: #0b0d12;
+  --text-muted-light: #64748b;
+  --text-muted-dark: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #08080a;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #08080a;
+}
+
+/* Custom utility classes for exact visual fidelity */
+.crimson-card {
+  background:
+    radial-gradient(ellipse 110% 62% at 62% 0%, rgba(235, 56, 84, 0.96) 0%, rgba(168, 22, 46, 0.85) 36%, rgba(24, 5, 10, 0.98) 68%, #030305 100%);
+  box-shadow:
+    0 28px 65px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 155, 175, 0.25);
+  border: 1px solid rgba(255, 105, 130, 0.16);
+}
+
+.glass-pill-nav {
+  background: rgba(14, 24, 62, 0.35);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.dark-glass-card {
+  background: rgba(18, 19, 24, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
+}
+
+.dot-matrix-bg {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.blue-glow-widget {
+  background: linear-gradient(145deg, rgba(84, 130, 240, 0.28) 0%, rgba(18, 34, 88, 0.65) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(165, 195, 255, 0.35);
+  box-shadow:
+    0 30px 70px rgba(4, 10, 38, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.32);
+}
+
+.portrait-fade {
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 62%, rgba(0, 0, 0, 0) 100%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 62%, rgba(0, 0, 0, 0) 100%);
+}
+
+.band-blend {
+  mix-blend-mode: lighten;
+  -webkit-mask-image: radial-gradient(ellipse 80% 78% at 50% 50%, #000 58%, transparent 100%);
+  mask-image: radial-gradient(ellipse 80% 78% at 50% 50%, #000 58%, transparent 100%);
+}
